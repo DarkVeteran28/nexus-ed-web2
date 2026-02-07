@@ -1,0 +1,191 @@
+{
+  "identity": {
+    "name": "Academic Futura",
+    "description": "A high-performance, visually stunning school management platform that blends professional functionality with vibrant, student-friendly aesthetics. It rejects the sterile 'spreadsheet' look of traditional LMS in favor of a modern, app-like experience.",
+    "emotional_tone": "Energetic, Transparent, Fluid, Intelligent",
+    "visual_style": "Glassmorphism, Bento Grids, High-Saturation Accents, Deep Gradients",
+    "theme_strategy": "Hybrid (Light Mode Base with Dark/Vibrant Glass Overlays)"
+  },
+  "typography": {
+    "headings": {
+      "family": "Outfit",
+      "weights": ["500", "700"],
+      "usage": "Page titles, Section headers, Hero text"
+    },
+    "body": {
+      "family": "Manrope",
+      "weights": ["400", "500", "600"],
+      "usage": "Paragraphs, UI elements, Data tables"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": ["400"],
+      "usage": "Code snippets, IDs, Technical data"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "student": "#3B82F6", 
+        "teacher": "#4F46E5",
+        "admin": "#0F172A"
+      },
+      "secondary": "#8B5CF6",
+      "accent": "#14B8A6",
+      "background": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "text": {
+        "primary": "#0F172A",
+        "secondary": "#64748B",
+        "muted": "#94A3B8"
+      },
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    },
+    "gradients": {
+      "student_hero": "linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%)",
+      "teacher_hero": "linear-gradient(135deg, #4F46E5 0%, #06B6D4 100%)",
+      "admin_hero": "linear-gradient(135deg, #0F172A 0%, #334155 100%)",
+      "glass_overlay": "linear-gradient(180deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.4) 100%)"
+    }
+  },
+  "layout_strategy": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing_scale": "p-1, p-2, p-4, p-6, p-8, p-12, p-16, p-20, p-24, p-32",
+    "grid_system": {
+      "dashboard_student": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "dashboard_teacher": "grid grid-cols-1 md:grid-cols-4 gap-6",
+      "bento_spans": {
+        "hero": "col-span-12 md:col-span-8 row-span-2",
+        "sidebar": "col-span-12 md:col-span-4 row-span-3",
+        "standard": "col-span-12 md:col-span-4"
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "base_style": "inline-flex items-center justify-center rounded-full text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50",
+      "variants": {
+        "default": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl transition-all duration-300",
+        "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+        "ghost": "hover:bg-accent hover:text-accent-foreground",
+        "glass": "bg-white/20 backdrop-blur-lg border border-white/30 text-foreground hover:bg-white/30"
+      }
+    },
+    "cards": {
+      "style": "rounded-2xl border border-border/50 bg-white/70 backdrop-blur-xl shadow-sm hover:shadow-md transition-all duration-300",
+      "padding": "p-6"
+    },
+    "inputs": {
+      "style": "flex h-12 w-full rounded-xl border border-input bg-white/50 px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 transition-all duration-200"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "heavy": "backdrop-blur-2xl bg-white/80 border border-white/20",
+      "light": "backdrop-blur-md bg-white/40 border border-white/10"
+    },
+    "shadows": {
+      "glow": "0 0 20px rgba(59, 130, 246, 0.5)",
+      "soft": "0 10px 40px -10px rgba(0,0,0,0.05)"
+    },
+    "borders": "1px solid rgba(255,255,255,0.1)"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 20 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -20 },
+      "transition": { "duration": 0.4, "ease": "easeOut" }
+    },
+    "list_stagger": {
+      "container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": { "staggerChildren": 0.1 }
+        }
+      },
+      "item": {
+        "hidden": { "opacity": 0, "y": 20 },
+        "show": { "opacity": 1, "y": 0 }
+      }
+    },
+    "hover_lift": {
+      "scale": 1.02,
+      "y": -4,
+      "transition": { "type": "spring", "stiffness": 300 }
+    }
+  },
+  "images": {
+    "login_hero": {
+      "url": "https://images.pexels.com/photos/28428587/pexels-photo-28428587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Abstract 3D digital art representing future tech"
+    },
+    "student_welcome": {
+      "url": "https://images.pexels.com/photos/4019759/pexels-photo-4019759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Happy student studying in a modern classroom"
+    },
+    "school_building": {
+      "url": "https://images.unsplash.com/photo-1731349219592-60ca16964631?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzY2hvb2wlMjBidWlsZGluZyUyMGFyY2hpdGVjdHVyZSUyMHN1bm55fGVufDB8fHx8MTc3MDQ3MTgwNXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Modern school architecture"
+    }
+  },
+  "page_specifics": {
+    "login": {
+      "layout": "Split screen (60% image / 40% form)",
+      "features": "Role selection tabs (Student/Teacher/Admin) with large icons, Animated form entry"
+    },
+    "student_dashboard": {
+      "layout": "Bento Grid",
+      "widgets": [
+        "My Analytics (Growth Index) - Recharts Pie/Area Chart",
+        "Homework Highlights - Horizontal Scroll",
+        "Class Chatroom - Live Feed Preview",
+        "School Calendar - Mini Calendar"
+      ]
+    },
+    "teacher_dashboard": {
+      "layout": "Sidebar + Content Area",
+      "widgets": [
+        "Marks Update - Data Table with inline editing",
+        "Class Chatrooms - Tabbed Interface",
+        "AI Lesson Plan - Chat/Editor Interface"
+      ]
+    },
+    "admin_dashboard": {
+      "layout": "Grid Overview",
+      "widgets": [
+        "Global Analytics - Bar Charts",
+        "Class Management - List View"
+      ]
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure text meets WCAG AA standards. Use darker shades of primary colors for text on light backgrounds.",
+    "focus": "Visible ring-2 ring-offset-2 ring-primary for all interactive elements.",
+    "reduced_motion": "Respect prefers-reduced-motion media query."
+  },
+  "instructions_to_main_agent": [
+    "Install 'framer-motion', 'recharts', 'lucide-react', 'date-fns', 'clsx', 'tailwind-merge' immediately.",
+    "Use the provided image URLs for specific sections. Do not use placeholders.",
+    "Implement the 'Glassmorphism' style for cards and overlays using the 'backdrop-blur' and 'bg-white/xx' utilities.",
+    "Ensure the 'Role Selection' on the login page is the first step or very prominent.",
+    "For 'My Analytics', use Recharts to create a visually engaging growth chart (e.g., AreaChart with gradient fill).",
+    "Use 'Outfit' font for all headings to give it a distinct look.",
+    "Do NOT use default shadcn card styles. Customize them to match the 'Cards' spec in this file (rounded-2xl, backdrop-blur).",
+    "Add 'data-testid' to all buttons and inputs.",
+    "The chat interface should feel like a modern messaging app (e.g., WhatsApp/Telegram) with bubble styles."
+  ],
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN"
+  ]
+}
